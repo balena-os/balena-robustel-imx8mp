@@ -1,6 +1,29 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.2.0
+## (2026-12-01)
+
+
+<details>
+<summary> Update layers/meta-balena to 5592091f1cf5ba2aa8c6f95c38a668c82881ca05 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.2.0
+> ### (Invalid date)
+> 
+> * use CONFIG_TEST_FIRMWARE to test extra firmware feature [Yann CARDAILLAC]
+> * allows secureboot to use extra-firmware feature [Yann CARDAILLAC]
+> * extra firmware respects the interface with the supervisor and is sanitized [Yann CARDAILLAC]
+> 
+> ## meta-balena-9.1.6
+> ### (2026-11-29)
+> 
+> * hostapp: Narrow the manifest and SBOM asset globs [Kyle Harding]
+> * hostapp: Drop the rpi-eeprom secure-boot-lock asset [Kyle Harding]
+> 
+
+</details>
+
 # v9.1.5+rev1
 ## (2026-11-30)
 
