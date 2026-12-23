@@ -1,6 +1,26 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.7
+## (2026-12-23)
+
+
+<details>
+<summary> Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.7
+> ### (2026-12-23)
+> 
+> * sanitize upgrade_available [Yann CARDAILLAC]
+> 
+> ## meta-balena-9.4.6
+> ### (2026-12-22)
+> 
+> * fix kirstone exposure to cve-2026-13595 [Yann CARDAILLAC]
+> 
+
+</details>
+
 # v9.4.5+rev1
 ## (2026-12-22)
 
